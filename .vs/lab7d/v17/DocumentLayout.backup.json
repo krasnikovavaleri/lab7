@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C14AED-4436-4D5D-9F35-B16032CD35F8}|lab7d\\lab7d.csproj|d:\\\u043B\u0454\u0440\u0430\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u043A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C14AED-4436-4D5D-9F35-B16032CD35F8}|lab7d\\lab7d.csproj|solutionrelative:lab7d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C14AED-4436-4D5D-9F35-B16032CD35F8}|lab7d\\lab7d.csproj|d:\\\u043B\u0454\u0440\u0430\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u043A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C14AED-4436-4D5D-9F35-B16032CD35F8}|lab7d\\lab7d.csproj|solutionrelative:lab7d\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C14AED-4436-4D5D-9F35-B16032CD35F8}|lab7d\\lab7d.csproj|d:\\\u043B\u0454\u0440\u0430\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u043A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C14AED-4436-4D5D-9F35-B16032CD35F8}|lab7d\\lab7d.csproj|solutionrelative:lab7d\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "lab7d\\Form1.Designer.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\Form1.Designer.cs",
+              "RelativeToolTip": "lab7d\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:56:12.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\Form1.cs",
+              "RelativeDocumentMoniker": "lab7d\\Form1.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\Form1.cs",
+              "RelativeToolTip": "lab7d\\Form1.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:49:50.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\Form1.cs",
+              "RelativeDocumentMoniker": "lab7d\\Form1.cs",
+              "ToolTip": "D:\\\u041B\u0454\u0440\u0430\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F 3 \u043A\u0443\u0440\u0441\\\u041A\u0440\u043E\u0441\\lab7\\lab7d\\lab7d\\Form1.cs [Design]",
+              "RelativeToolTip": "lab7d\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T09:44:03.187Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

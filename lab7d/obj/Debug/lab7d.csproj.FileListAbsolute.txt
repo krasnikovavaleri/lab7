@@ -1,0 +1,11 @@
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\bin\Debug\lab7d.exe.config
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\bin\Debug\lab7d.exe
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\bin\Debug\lab7d.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.csproj.AssemblyReference.cache
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.Properties.Resources.resources
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.csproj.GenerateResource.cache
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.csproj.CoreCompileInputs.cache
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.exe
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.pdb
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.exe.config
+D:\Лєра\Навчання 3 курс\Крос\lab7\lab7d\lab7d\obj\Debug\lab7d.Form1.resources
